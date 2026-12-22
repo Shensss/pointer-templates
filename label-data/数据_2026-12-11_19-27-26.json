@@ -165,9 +165,11 @@
     ]
   ],
   "createdAt": "2026-12-11T11:27:37.796Z",
-  "updatedAt": "2026-12-11T11:29:06.118Z",
+  "updatedAt": "2026-12-22T02:11:33.619Z",
   "sharing": {
     "from": "沈德众",
     "to": "沈德昆"
-  }
+  },
+  "read": true,
+  "printed": false
 }
